@@ -6,7 +6,7 @@ If you encountered any problems, please check this following items:
 * Do not modifications to the plugin structure and prefab naming
 * Make sure you are using the right and last version of the plugin for your specific unity version (2018 or 2019)
 
-If you still encounter problems, please create an issue with the following information:
+If you still encounter problems, please create an [issue](https://github.com/EvilMindDevs/hms-unity-plugin/issues) with the following information:
 * Unity version
 * Plugin version (package or commit)
 * Mono or IL2CPP
